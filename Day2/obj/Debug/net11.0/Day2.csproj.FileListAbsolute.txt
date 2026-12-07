@@ -1,0 +1,16 @@
+C:\.Net learn\CSharpLearning\Day2\bin\Debug\net11.0\Day2.exe
+C:\.Net learn\CSharpLearning\Day2\bin\Debug\net11.0\Day2.deps.json
+C:\.Net learn\CSharpLearning\Day2\bin\Debug\net11.0\Day2.runtimeconfig.json
+C:\.Net learn\CSharpLearning\Day2\bin\Debug\net11.0\Day2.runtimeconfig.dev.json
+C:\.Net learn\CSharpLearning\Day2\bin\Debug\net11.0\Day2.dll
+C:\.Net learn\CSharpLearning\Day2\bin\Debug\net11.0\Day2.pdb
+C:\.Net learn\CSharpLearning\Day2\obj\Debug\net11.0\Day2.GeneratedMSBuildEditorConfig.editorconfig
+C:\.Net learn\CSharpLearning\Day2\obj\Debug\net11.0\Day2.AssemblyInfoInputs.cache
+C:\.Net learn\CSharpLearning\Day2\obj\Debug\net11.0\Day2.AssemblyInfo.cs
+C:\.Net learn\CSharpLearning\Day2\obj\Debug\net11.0\Day2.csproj.CoreCompileInputs.cache
+C:\.Net learn\CSharpLearning\Day2\obj\Debug\net11.0\Day2.dll
+C:\.Net learn\CSharpLearning\Day2\obj\Debug\net11.0\refint\Day2.dll
+C:\.Net learn\CSharpLearning\Day2\obj\Debug\net11.0\Day2.pdb
+C:\.Net learn\CSharpLearning\Day2\obj\Debug\net11.0\Day2.genruntimeconfig.cache
+C:\.Net learn\CSharpLearning\Day2\obj\Debug\net11.0\ref\Day2.dll
+C:\.Net learn\CSharpLearning\Day2\obj\Debug\net11.0\Day2.csproj.Up2Date
